@@ -1,0 +1,28 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+*.tfplan
+*.backup
+terraform.tfvars
+
+# Kubernetes
+kubeconfig.yaml
+*.log
+
+# AWS CLI
+.aws/
+
+# Helm
+charts/
+*.tgz
+
+# OS/Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.bak
